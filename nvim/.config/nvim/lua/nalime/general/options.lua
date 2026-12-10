@@ -18,7 +18,7 @@ vim.opt.breakindentopt = "min:60"
 vim.opt.scrolloff = 5
 
 -- Show column guide @ column 80
-vim.opt.colorcolumn = { 80 }
+vim.opt.colorcolumn = { "80" }
 
 -- Full-width window bars
 vim.opt.fillchars = "vert:█"
