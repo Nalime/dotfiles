@@ -1,7 +1,9 @@
 #!/bin/sh
 
-# Use below style for Qt5 apps
-export QT_STYLE_OVERRIDE=adwaita-dark
+# https://wiki.archlinux.org/title/Dark_mode_switching#
+export GTK_THEME=Adwaita:dark
+export GTK2_RC_FILES=/usr/share/themes/Adwaita-dark/gtk-2.0/gtkrc
+export QT_STYLE_OVERRIDE=Adwaita-Dark
 
 # Make Qt5 apps use GTK configurations
 export XDG_CURRENT_DESKTOP=GNOME
